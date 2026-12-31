@@ -1,0 +1,6 @@
+.venv/
+data/
+spark-warehouse/
+metastore_db/
+*.log
+.ipynb_checkpoints/
